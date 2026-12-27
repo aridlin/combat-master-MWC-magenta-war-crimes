@@ -43,6 +43,13 @@ class Transactions(unittest.TestCase):
     def test_interrupted_commit_recovers(self,_):
         rel='root/root';target=self.root/rel;before=digest(target);backup=self.state/'undo';backup.write_bytes(target.read_bytes());target.write_bytes(b'after');dump(self.state/'pending.json',{'id':'crashed','files':[{'bundle':rel,'backup':str(backup),'before':before,'after':digest(target)}]})
         e.recover(self.config,self.state);self.assertEqual(digest(target),before)
+    def test_old_build_cannot_supply_backups(self):
+        old=dict(self.saved,build_id='24397779')
+        dump(self.state/'state.json',old)
+        with self.assertRaisesRegex(ValueError,'another Steam build'):
+            e.snapshot(dict(self.config,expected_build_id='27682149'),self.state)
+        self.assertEqual(json.loads((self.state/'state.json').read_text()),old)
+
     def test_lock_exclusive(self):
         with e.locked(self.state):
             with self.assertRaises(OSError):

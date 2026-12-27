@@ -52,7 +52,7 @@ def main():
         jungle_map=json.loads((ROOT/'config/audiojungle-map.json').read_text())
         if [(row['id'],row['name']) for row in jungle_map['clips']]!=[(row['id'],row['name']) for row in audio_map['clips']]:raise ValueError('Audiojungle must own the four reviewed Minigun audio slots')
         targets=json.loads((ROOT/'config/operator-first-person-targets.json').read_text())['operators']
-        if len(targets)!=32:raise ValueError('Incomplete first-person operator index')
+        if len(targets)!=34:raise ValueError('Incomplete first-person operator index')
         validate_assignments({'operator_0':'titanfall_pilot','operator_30':'shrek'},targets)
         print(json.dumps({'model_assets_verified':rows,'operator_sources_verified':operators,'viewmodel_volume':{name:viewmodel_settings(name) for name in ('shrek','fishguy','titanfall_pilot')},'fishguy_anatomical_wrist_fit':{'palm_landmarks_verified':True,'distal_forearm_transition_enabled':True},'shooting_lens_module_imported':True,'tf2_audio':{'module_imported':True,'mapped_native_clips':len(audio_map['clips']),'requires_local_tf2':True,'audio_bundled':False},'audiojungle':{'module_imported':True,'mapped_native_clips':len(jungle_map['clips']),'local_source_required':True,'audio_bundled':False,'fixed_excerpts_only':True},'sonic_visual_module_imported':sonic_impact.BUNDLE=='src/weapons/weapons','renderer_bounds_root_probe_verified':True,'renderer_bounds_float32_stable':True,'sky_faces':len(faces(32)),'minecraft_sky':{'local_client_importer':callable(load_minecraft_sky),'artwork_bundled':False,'default':'generated','nighttime_gameplay_tested':False},'game_files_modified':False,'in_game_tested':False},indent=2));return
     if a.status:

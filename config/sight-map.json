@@ -526,5 +526,38 @@
       "id": 5406375358512094429,
       "name": "reticle_sniper_10"
     }
+  },
+  {
+    "id": 274,
+    "label": "Ignition",
+    "guid": "905c3f16f79147cea59ce71242317fd8",
+    "type": "reticle",
+    "bundle": "src/weapons/attachments",
+    "texture": {
+      "id": -7759666944150131669,
+      "name": "reticle_reflex_19_S6_Racing"
+    }
+  },
+  {
+    "id": 526,
+    "label": "Split Time",
+    "guid": "d3d35596ea604cfc9b29ed66a2239c1b",
+    "type": "reticle",
+    "bundle": "src/weapons/attachments",
+    "texture": {
+      "id": -8919783674917817816,
+      "name": "reticle_acog_15_S6_Racing"
+    }
+  },
+  {
+    "id": 784,
+    "label": "Sniper S6 Racing",
+    "guid": "d78a3f2134a147fbaecc3d26ba8add1d",
+    "type": "reticle",
+    "bundle": "src/weapons/attachments",
+    "texture": {
+      "id": 6576165312779920453,
+      "name": "reticle_sniper_18_S6_Racing"
+    }
   }
 ]

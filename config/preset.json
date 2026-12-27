@@ -2,8 +2,8 @@
   "preset": "Fine / Quiet Light-Dot Halftone",
   "bundle_root": "",
   "app_manifest": "",
-  "expected_build_id": "24397779",
-  "expected_unity_version": "6000.3.19f1",
+  "expected_build_id": "27682149",
+  "expected_unity_version": "6000.3.29f1",
   "source_overrides": {},
   "paths": {
     "canonical": "light_dot_textures",
@@ -83,7 +83,7 @@
     "Albedo",
     "Base_Map"
   ],
-  "excluded_name_regex": "(?i)(?:lightmap|splatmap|controlmap|reticle|crosshair|scope.?mask|scope.?lens|ui_|icon|font|sprite|gradient|noise|particle|trail|flare|blood|muzzle.?flash|\\bSDF\\b)",
+  "excluded_name_regex": "(?i)(?:lightmap|splatmap|controlmap|reticle|crosshair|scope.?mask|scope.?lens|ui_|(?<!un)icon|font|sprite|gradient|noise|particle|trail(?!er)|flare|blood|muzzle.?flash|\\bSDF\\b)",
   "material_rules": [
     {
       "category": "characters",
@@ -95,7 +95,7 @@
     },
     {
       "category": "sheet_metal",
-      "regex": "(?i)(?:metal(?!lic)|corrugat|container|steel|iron|alumini|tin_roof|chain|tank|electrical|conductor|cabinet)"
+      "regex": "(?i)(?:metal(?!lic)|corrugat|container|steel|iron|alumini|tin_roof|chain|tank(?!stelle)|electrical|conductor|cabinet)"
     },
     {
       "category": "concrete",
@@ -103,11 +103,11 @@
     },
     {
       "category": "wood",
-      "regex": "(?i)(?:(?<![a-z])wood|timber|plywood|plank|lumber|pallet|bark)"
+      "regex": "(?i)(?:(?<![a-z])wood|oldwood|oldhousemapwood|timber|plywood|plank|lumber|pallet|bark)"
     },
     {
       "category": "dirt",
-      "regex": "(?i)(?:\\bdirt\\b|(?:^|_)dirt|asphalt|gravel|soil|ground.?sand|sand.?ground|earth|\\bmud\\b|muddy)"
+      "regex": "(?i)(?:\\bdirt\\b|(?:^|_)dirt(?!y)|asphalt|gravel|soil|ground.?sand|sand.?ground|earth|\\bmud\\b|muddy)"
     },
     {
       "category": "glass",
@@ -224,10 +224,61 @@
     "CAB-1202e3a50aee6588564708882f50af6b:-2142077520139213228": "characters",
     "CAB-1202e3a50aee6588564708882f50af6b:-238922052392041114": "characters",
     "CAB-1202e3a50aee6588564708882f50af6b:3970056884204189994": "characters",
-    "CAB-1202e3a50aee6588564708882f50af6b:7213317379028215640": "characters"
+    "CAB-1202e3a50aee6588564708882f50af6b:7213317379028215640": "characters",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:293": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:145": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:375": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:131": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:242": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:101": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:183": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:199": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:358": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:303": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:288": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:107": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:331": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:339": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:94": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:327": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:140": "concrete",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:273": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:133": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:342": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:3055486905562512674": "wood",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-6639548860400015597": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-7842003491044067390": "concrete",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-1203102397800856439": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-5252476303986673971": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:6106379025301726288": "wood",
+    "CAB-221c604a74324bdd5b2c40803a928e51:3628773913763254763": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-1095215136999666332": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:6031836948396242635": "wood",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-3770568436810688345": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:2529921041492317288": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-8049895129951544965": "glass",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-6283645946736683121": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:6959279245610417912": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-4395615368954617997": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:8253738384906684973": "wood",
+    "CAB-221c604a74324bdd5b2c40803a928e51:5700260613878030585": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:6610465284458611407": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:2797800809528234339": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-4770063418064284124": "wood",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-8870509078747386857": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:862923642646151960": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-653053110821214232": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-3320149238777796709": "sheet_metal",
+    "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:374": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:7416934714885225368": "sheet_metal",
+    "CAB-221c604a74324bdd5b2c40803a928e51:-76069434601552705": "sheet_metal",
+    "CAB-df137edce877e4aece860a0c28e452c5:-2194915309759859857": "characters",
+    "CAB-df137edce877e4aece860a0c28e452c5:5637049400278395441": "sheet_metal",
+    "CAB-df137edce877e4aece860a0c28e452c5:5124254552180153147": "weapons",
+    "CAB-df137edce877e4aece860a0c28e452c5:-922204845779792855": "sheet_metal"
   },
   "notes": "Run configure.py to create an ignored local halftone.json. Review new game versions before changing build guards.",
-  "weapon_name_regex": "(?i)(?:^|_)(?:AK|AR|AS_VAL|AWM|Barrett|BenelliM2|ButterflyKnife|ButterflySilver|CZ|DE|GM6|GL|GunSM|Kar98K|Katana|M48|M67|MAC10|MP5|MP7|P320|P320XV|P90|PM|SG|SIG|Sig|SNR|SM|SSA|Vector|r700|1911|karambit|Knife|Scope|Suppressor|Handguard|Receiver|Sniper|Minigun|PunchDaggers|GladiatorKnife|ThrowAxe|Shuriken|Thermite)(?:_|\\b|[0-9])",
+  "weapon_name_regex": "(?i)(?:^|_)(?:AK|AR|AS_VAL|AWM|Barrett|BenelliM2|ButterflyKnife|ButterflySilver|CZ|DE|GM6|GL|GunSM|Henry_?X|ZenitsuSword|Rhino60DS|Kar98K|Katana|M48|M67|MAC10|MP5|MP7|P320|P320XV|P90|PM|SG|SIG|Sig|SNR|SM|SSA|Vector|r700|1911|karambit|Knife|Scope|Suppressor|Handguard|Receiver|Sniper|Minigun|PunchDaggers|GladiatorKnife|ThrowAxe|Shuriken|Thermite)(?:_|\\b|[0-9])",
   "coverage_mode": "all_surface_albedo",
   "fallback_category": "concrete"
 }

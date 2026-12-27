@@ -11,6 +11,10 @@ retexture work, not the cat prototype. More captures are in
 
 ## Current state
 
+The Season 6 preview targets Linux Steam build **27682149**. It adds Pokrovsk terrain and sky materials, the racing collection, Mercy Racer and Vixen Racer, and refreshed Ghost bindings. The installer checks the backup build before recovery.
+
+**Upgrading from an earlier build?** Keep your old backups. Start with original Steam files for build 27682149 and use a fresh [installer state directory](installer/README.md) with `--state`. Use that same directory on subsequent launches. Never restore an older build’s bundles over Season 6.
+
 | Feature | State |
 | --- | --- |
 | Fine / Quiet Light-Dot Halftone | Implemented and applied locally; gameplay captures available |
@@ -21,26 +25,26 @@ retexture work, not the cat prototype. More captures are in
 | FT mod manager | Individual cards, previews, per-operator assignments and independent magenta controls; verified backups/transactions. Linux UI tested; Windows VM UI/preferences/runtime checked; Windows game edits untested. |
 | Optional Minigun audio | Local vanilla TF2 and Audiojungle excerpts have explicit slot conflict handling and private build/removal checks. Included as optional local-source modules in v0.1.10-preview; native in-game audition remains pending. |
 | Shared albedo separation | Implemented with category-specific copies and verified material bindings |
-| Map texture arrays | Implemented for the four inspected BC7 albedo arrays, 50 layers |
+| Map texture arrays | Implemented for five inspected BC7 albedo arrays, 58 layers |
 | Lynx cat geometry | Actual M1A0 ginger cat imported locally; original tail and full body preserved |
 | Lynx bundle prototype | M1A0 v5 installed; full rear body/tail visible in native armory; current first-person testing pending |
 | Procedural fallback | Earlier gray-cat showcase verified; source OBJ/GLB remains available |
 | Cat firing, reload, ADS and muzzle alignment | **Not verified**; isolated guest profile has the weapon locked |
 | Bright blue CombatZone loot crates | Three materials installed and file-verified; world appearance not yet tested |
 | Steg Spikes visual replacement | Conventional notch and post installed; game-visible alignment unverified |
-| Reticle pictures | 38 changed to Sun; seven requested names preserved |
-| Helicopter glass | Little Bird window material cleared across 21 render bindings; file-verified, visual testing pending |
+| Reticle pictures | 41 mapped to Sun; seven requested names preserved |
+| Helicopter glass | Little Bird window material cleared across 27 render bindings; file-verified, visual testing pending |
 | Lynx cat audio | Seven shot/reload/bolt samples replaced with addon cat noises; exact PCM/FMOD round-trip, in-game audition pending |
 | FOV management / crosshair overlay | Not implemented in this repository |
 
-The inspected build is Steam **2281730**, build **24397779**, native Linux
-Unity **6000.3.19f1 / IL2CPP**. Unknown builds stop at the version/hash guards.
+The inspected build is Steam **2281730**, build **27682149**, native Linux
+Unity **6000.3.29f1 / IL2CPP**. Unknown builds stop at the version/hash guards.
 There is no Mono loader, process injection, network modification or integrity
 bypass. Use these experiments offline or in an explicitly authorized setup.
 
 The v0.1.3 preview supports separately imported armored Grapple and female Pulse Blade pilots; see [native pilot import and test status](docs/titanfall-native-import.md). Public packages require prepared local pilot sources; the direct Steam decoder remains a separate development tool.
 
-The [v0.1.12-preview Linux and Windows installers](https://github.com/aridlin/combat-master-MWC-magenta-war-crimes/releases/tag/v0.1.12-preview) include the Sonic metalness-map correction and small-screen window fix. [Package validation](docs/sonic-material-package-verification.json) separates packaged backend checks from native game acceptance. Read the [native operator review](docs/operator-runtime-review.md) for material/headwear fixes, Fishguy wrist fitting and remaining deformation limits; each release identifies its source revision.
+[Download v0.1.13-preview for Linux or Windows](https://github.com/aridlin/combat-master-MWC-magenta-war-crimes/releases/tag/v0.1.13-preview). The release includes checksums and a validation report. Windows game edits and Season 6 match gameplay remain unverified. Read the [native operator review](docs/operator-runtime-review.md) for material/headwear fixes, Fishguy wrist fitting and remaining deformation limits; each release identifies its source revision.
 
 ## Setup
 
@@ -111,16 +115,17 @@ preset. Mixed atlases/layers receive documented whole-surface approximations;
 the tool does not infer semantic regions inside an atlas. UI, effects,
 normals, masks, packed material maps and baked lighting remain separate.
 
-The local full pass changed 5,234 albedos, added 11 category copies for six
-shared sources, and changed 50 map-array layers across 76 bundles. These are
-results for the inspected build, not portable fixed counts or universal
-coverage guarantees for later builds/runtime downloads.
+On Steam build 27682149, the full preset changed 5,845 individual albedos
+and created 16 category-specific copies of nine shared textures. It rebound
+43 material slots and preserved transparency through all 58 array layers.
+The Pokrovsk terrain uses eight diffuse layers. Its normal and occlusion
+array remains unchanged. Counts apply to this Linux build.
 
 Original UVs and material tiling determine physical scale. The requested
 1.28-meter tile is **not** a measured world-space result. Compression,
 filtering and lighting introduce colors beyond the two exact source RGBs.
 RGBA array conversion preserves every decoded alpha mip but adds about
-176 MiB of texture storage. Frame-time/VRAM behavior has not been measured.
+184 MiB of texture storage. Frame-time/VRAM behavior has not been measured.
 
 ## Actual M1A0 ginger Lynx
 
@@ -133,7 +138,7 @@ remain unverified; the earlier gray-cat screenshot below is a fallback test.
 ## Sight customization
 
 Steg Spikes receives a conventional rear notch/front post at its existing aim
-point. Thirty-eight reticle pictures use Sun; Red Dot, Red Arrow, Toxic Tris,
+point. Forty-one reticle pictures use Sun; Red Dot, Red Arrow, Toxic Tris,
 Blue Dot, Circle Dot, Sun and Pulse are preserved. See [build, installation,
 verification and layered rollback](docs/sight-customization.md). Both sight
 features are installed and file-verified, with game-visible testing pending.
@@ -148,7 +153,7 @@ unchanged. No animation, weapon stats, firing or reload logic is modified.
 ## Helicopter windows
 
 The Little Bird glass material contributes zero visible color/opacity across
-21 render bindings, while body materials, frames, collision and scripts remain
+27 render bindings, while body materials, frames, collision and scripts remain
 unchanged. The separate module builds on the installed blue-crate baseline:
 
 ```sh

@@ -1,5 +1,5 @@
 {
-  "build_id": "24397779",
+  "build_id": "27682149",
   "operators": [
     {
       "id": "operator_0",
@@ -8,7 +8,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "c3f28381d04a6b04eb964c2c727b68b0",
       "prefab_path_id": "8681120419374396685",
-      "resource_path_id": "4724",
+      "resource_path_id": "4865",
       "renderers": [
         {
           "path_id": "-6446956547449719539",
@@ -32,7 +32,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "0d8b710d7f999a34a9e5b2dab86753b1",
       "prefab_path_id": "4677667616714901477",
-      "resource_path_id": "4725",
+      "resource_path_id": "4866",
       "renderers": [
         {
           "path_id": "4269109331880101861",
@@ -56,7 +56,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "a98a96f3023cf464c9454f03dba0fa9d",
       "prefab_path_id": "-1252489719576191327",
-      "resource_path_id": "4736",
+      "resource_path_id": "4877",
       "renderers": [
         {
           "path_id": "-552105254557901151",
@@ -80,7 +80,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "87d98966a17a3934e99ed0e64aa9b739",
       "prefab_path_id": "4198275468421694351",
-      "resource_path_id": "4747",
+      "resource_path_id": "4888",
       "renderers": [
         {
           "path_id": "-7156458465408646257",
@@ -104,7 +104,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "6bc5cfe6318924c2ea791b12410af169",
       "prefab_path_id": "3753775596574564186",
-      "resource_path_id": "4750",
+      "resource_path_id": "4893",
       "renderers": [
         {
           "path_id": "1641577943820033882",
@@ -128,7 +128,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "554f9dbbde8643e4b95d57c2999b27a6",
       "prefab_path_id": "5272809465640699864",
-      "resource_path_id": "4751",
+      "resource_path_id": "4894",
       "renderers": [
         {
           "path_id": "-3124033951873120296",
@@ -152,7 +152,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "2834a8e3e5c00404cbfe970f6f91bb32",
       "prefab_path_id": "8346640973172200956",
-      "resource_path_id": "4752",
+      "resource_path_id": "4895",
       "renderers": [
         {
           "path_id": "-7850863103506688516",
@@ -176,7 +176,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "cc1745537e81d444f81506af0e73a0e6",
       "prefab_path_id": "-989681269134822913",
-      "resource_path_id": "4753",
+      "resource_path_id": "4896",
       "renderers": [
         {
           "path_id": "-3802603851012345345",
@@ -200,7 +200,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "fdea5259df03d5941a19ac88879ab239",
       "prefab_path_id": "6035744671513052149",
-      "resource_path_id": "4754",
+      "resource_path_id": "4897",
       "renderers": [
         {
           "path_id": "-4787179290932083723",
@@ -224,7 +224,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "eff034f9fef5d46bfbb82aa0dfa363b5",
       "prefab_path_id": "-1826611153562926426",
-      "resource_path_id": "4755",
+      "resource_path_id": "4898",
       "renderers": [
         {
           "path_id": "7459414141908648614",
@@ -248,7 +248,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "43f14adb1299641c99da79eeb7937b16",
       "prefab_path_id": "-1076555459065404718",
-      "resource_path_id": "4726",
+      "resource_path_id": "4867",
       "renderers": [
         {
           "path_id": "-8217188275901750574",
@@ -272,7 +272,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "feb56fa94aa2e44f1a2d0704309fd34f",
       "prefab_path_id": "3055870722490069979",
-      "resource_path_id": "4727",
+      "resource_path_id": "4868",
       "renderers": [
         {
           "path_id": "-2476197397630454821",
@@ -296,7 +296,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "fdea5259df03d5941a19ac88879ab239",
       "prefab_path_id": "6035744671513052149",
-      "resource_path_id": "4728",
+      "resource_path_id": "4869",
       "renderers": [
         {
           "path_id": "-4787179290932083723",
@@ -320,7 +320,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "de40f7918e3724d9b9475bc45bdcef1a",
       "prefab_path_id": "-5591378429344179773",
-      "resource_path_id": "4729",
+      "resource_path_id": "4870",
       "renderers": [
         {
           "path_id": "4476143713531894211",
@@ -344,7 +344,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "8710a5a33738a4801b1f7dbb707244f5",
       "prefab_path_id": "2740224381683767128",
-      "resource_path_id": "4730",
+      "resource_path_id": "4871",
       "renderers": [
         {
           "path_id": "-9085428690149697704",
@@ -368,7 +368,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "61ceb9ee7c88f4e139ae52c3e14b883f",
       "prefab_path_id": "7017709127939342346",
-      "resource_path_id": "4731",
+      "resource_path_id": "4872",
       "renderers": [
         {
           "path_id": "-519033934017314806",
@@ -392,7 +392,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "1c4435de1f97f204e8d75dc049423194",
       "prefab_path_id": "-9090165138007981029",
-      "resource_path_id": "4732",
+      "resource_path_id": "4873",
       "renderers": [
         {
           "path_id": "4301601354780771355",
@@ -416,7 +416,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "92c6b91a969f95945bcce3823f9bd23a",
       "prefab_path_id": "-2628493181943450059",
-      "resource_path_id": "4733",
+      "resource_path_id": "4874",
       "renderers": [
         {
           "path_id": "-7619494429500606923",
@@ -440,7 +440,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "99aa1b822079d6349bea469df09f66c5",
       "prefab_path_id": "-3372574413928042930",
-      "resource_path_id": "4734",
+      "resource_path_id": "4875",
       "renderers": [
         {
           "path_id": "-8575581469031240114",
@@ -536,7 +536,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "a01625e7d664e7646a929404ba20a01f",
       "prefab_path_id": "6621745241096690622",
-      "resource_path_id": "4735",
+      "resource_path_id": "4876",
       "renderers": [
         {
           "path_id": "-2876118853832107074",
@@ -560,7 +560,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "d152f2648a7b4584ab36b59817af90ab",
       "prefab_path_id": "-7418581888544657982",
-      "resource_path_id": "4737",
+      "resource_path_id": "4878",
       "renderers": [
         {
           "path_id": "-4912643636514705982",
@@ -584,7 +584,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "ddcfc8ffde023144abea2c2b1e90c90b",
       "prefab_path_id": "-490187059720384900",
-      "resource_path_id": "4738",
+      "resource_path_id": "4879",
       "renderers": [
         {
           "path_id": "-7242697081420214660",
@@ -620,7 +620,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "8e3c138c616cae5438e5c22d112cc39b",
       "prefab_path_id": "263263652738169200",
-      "resource_path_id": "4739",
+      "resource_path_id": "4880",
       "renderers": [
         {
           "path_id": "-8517439474302650000",
@@ -686,7 +686,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "97962426ec17a7e40a1282f66076708a",
       "prefab_path_id": "7589395949038439689",
-      "resource_path_id": "4740",
+      "resource_path_id": "4881",
       "renderers": [
         {
           "path_id": "-6636538168133382903",
@@ -710,7 +710,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "97962426ec17a7e40a1282f66076708a",
       "prefab_path_id": "7589395949038439689",
-      "resource_path_id": "4741",
+      "resource_path_id": "4882",
       "renderers": [
         {
           "path_id": "-6636538168133382903",
@@ -734,7 +734,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "97962426ec17a7e40a1282f66076708a",
       "prefab_path_id": "7589395949038439689",
-      "resource_path_id": "4742",
+      "resource_path_id": "4883",
       "renderers": [
         {
           "path_id": "-6636538168133382903",
@@ -758,7 +758,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "d272616fbc675b04e929c048e737d84e",
       "prefab_path_id": "-8371647676328995642",
-      "resource_path_id": "4743",
+      "resource_path_id": "4884",
       "renderers": [
         {
           "path_id": "-6893709451531742010",
@@ -782,7 +782,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "ebbc3175905517943abaa4e89059b08f",
       "prefab_path_id": "-8763709575654853706",
-      "resource_path_id": "4744",
+      "resource_path_id": "4885",
       "renderers": [
         {
           "path_id": "-5630602871048293450",
@@ -806,7 +806,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "024724892516288458b5b884d0452b4c",
       "prefab_path_id": "-4783803231512057881",
-      "resource_path_id": "4745",
+      "resource_path_id": "4886",
       "renderers": [
         {
           "path_id": "-3791119385787455513",
@@ -866,7 +866,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "e7fecddfa25645949aa7d7d694af73fb",
       "prefab_path_id": "1077681539000208053",
-      "resource_path_id": "4746",
+      "resource_path_id": "4887",
       "renderers": [
         {
           "path_id": "-9014785712294491467",
@@ -890,7 +890,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "51e340ad96e2b344e9c61674465894ee",
       "prefab_path_id": "3026630549454840909",
-      "resource_path_id": "4748",
+      "resource_path_id": "4889",
       "renderers": [
         {
           "path_id": "-2288515203743292339",
@@ -914,7 +914,7 @@
       "bundle": "src/first_person",
       "prefab_guid": "db234260965967540bbb52c3c7228054",
       "prefab_path_id": "6746472737025656883",
-      "resource_path_id": "4749",
+      "resource_path_id": "4890",
       "renderers": [
         {
           "path_id": "-8381054017121056717",
@@ -927,6 +927,162 @@
           "name": "arm_mesh_tris_LOD0",
           "bones": 80,
           "sha256": "bb92524fc53e2ccea194ff677c49b937f7dff6dc84e2b5f3ce81d5c062c82a47"
+        }
+      ],
+      "identity_verified": true
+    },
+    {
+      "id": "operator_32",
+      "name": "Mercy Racer",
+      "internal_name": "32.AngelRacer",
+      "bundle": "src/first_person",
+      "prefab_guid": "d536597f828dede46a98825d7fd8b8f3",
+      "prefab_path_id": "4438462378229009758",
+      "resource_path_id": "4891",
+      "renderers": [
+        {
+          "path_id": "-8645619369200349858",
+          "name": "arm_mesh_tris_LOD0",
+          "bones": 80,
+          "sha256": "63420a242b777780aadee66a9aba2c21b46f19a4b80a6320de2199f8ee60763c"
+        },
+        {
+          "path_id": "-7864048750640525986",
+          "name": "arm_mesh_tris_LOD0",
+          "bones": 80,
+          "sha256": "88760cf19f9f7f8bc4f85c64ed8327aa8f3244c6864c83a5fc2feb73f875efed"
+        },
+        {
+          "path_id": "-7729756209544983202",
+          "name": "arm_mesh_tris_LOD1",
+          "bones": 80,
+          "sha256": "da07c80b0bcb14fcc26c033d218f255726361b21cefc09e681fd17a4fa5bed80"
+        },
+        {
+          "path_id": "-3954635866788819618",
+          "name": "arm_mesh_tris_LOD1",
+          "bones": 80,
+          "sha256": "a0d0a613ec4ee31c5531478e1cd529be6c783bf15531b4d9f871e0833f19dd7c"
+        },
+        {
+          "path_id": "-1476746218269536930",
+          "name": "arm_mesh_tris_LOD1",
+          "bones": 80,
+          "sha256": "7027aff8d5ca91a5a3ef78678b9623e58d7bbb30ab0b9636b62c1263c1c0375c"
+        },
+        {
+          "path_id": "-37136294109016738",
+          "name": "arm_mesh_tris_LOD0",
+          "bones": 80,
+          "sha256": "3b7e7164e20746d0d171f940bc5b0c403789d4aaa602bc16a89d4e60477e5834"
+        },
+        {
+          "path_id": "588636866820083038",
+          "name": "arm_mesh_tris_LOD0",
+          "bones": 80,
+          "sha256": "0a6841a170b23b6e7c69fdc3d7aa734f10929a5f62f887b9e1ee33fd00878c42"
+        },
+        {
+          "path_id": "2729441943641165150",
+          "name": "arm_mesh_tris_LOD1",
+          "bones": 80,
+          "sha256": "e8d85f20c1ee0b1364e90f89bcdd45d5e8bca526f7901a84b118252072c661a2"
+        },
+        {
+          "path_id": "3764735172728163678",
+          "name": "arm_mesh_tris_LOD0",
+          "bones": 80,
+          "sha256": "3e36fd612f8db64f163755e5d737695f3c24005365a40d176996187d9eeca95e"
+        },
+        {
+          "path_id": "4106696767284481374",
+          "name": "arm_mesh_tris_LOD1",
+          "bones": 80,
+          "sha256": "af09ec520e31c6e9904d88b443bb70b5ec84702a44f5c838c2b5f93911128b0d"
+        },
+        {
+          "path_id": "6131672915486805342",
+          "name": "arm_mesh_tris_LOD1",
+          "bones": 80,
+          "sha256": "7e7723a5f70c69d4d27986d9d9a8dad77049c07221feffa380601b8494881706"
+        },
+        {
+          "path_id": "7451222294581054814",
+          "name": "arm_mesh_tris_LOD0",
+          "bones": 80,
+          "sha256": "8fa4ab5bae99ed0f6dd9ab2a7adf692d1cf5f3cdc379c84199b017d954e121ea"
+        }
+      ],
+      "identity_verified": true
+    },
+    {
+      "id": "operator_33",
+      "name": "Vixen Racer",
+      "internal_name": "33.AngelDevil",
+      "bundle": "src/first_person",
+      "prefab_guid": "e3220025e3ba5a847a78b808caa016d1",
+      "prefab_path_id": "-4218552212635704164",
+      "resource_path_id": "4892",
+      "renderers": [
+        {
+          "path_id": "-6880800185986833252",
+          "name": "arm_mesh_tris_LOD0",
+          "bones": 80,
+          "sha256": "2e1a66fb99a9b139f962428198bfc2b274d5bf9c32315a9e5ef66646d14da92b"
+        },
+        {
+          "path_id": "-4983765921596758884",
+          "name": "arm_mesh_tris_LOD1",
+          "bones": 80,
+          "sha256": "08948e07df34ead94061c098c8cfc94ac2d7f8eb2d96816180c1942ef9a7f91f"
+        },
+        {
+          "path_id": "-2922126157241375588",
+          "name": "arm_mesh_tris_LOD0",
+          "bones": 80,
+          "sha256": "87d7efd7fa88e148d0dbfa70d833b95c2e379f02ab8f1089ef0bd96617d230cb"
+        },
+        {
+          "path_id": "-1379820929088674660",
+          "name": "arm_mesh_tris_LOD1",
+          "bones": 80,
+          "sha256": "e3e28d510d335d98c0edb203d148296116935923fc85d4333eaa77a43bb7cb2f"
+        },
+        {
+          "path_id": "-644646257915845476",
+          "name": "arm_mesh_tris_LOD0",
+          "bones": 80,
+          "sha256": "ee9f1a1262343fa25633da2dee67b6ee46912a944824663ecdbd3a88df0518dd"
+        },
+        {
+          "path_id": "1929537192874484892",
+          "name": "arm_mesh_tris_LOD1",
+          "bones": 80,
+          "sha256": "4d7fa746172ba95e2136872a1d8351edaecf7a0de463c59c808c0b2f321f00af"
+        },
+        {
+          "path_id": "2756774660510196892",
+          "name": "arm_mesh_tris_LOD0",
+          "bones": 80,
+          "sha256": "a29b11de82501b04da9bb5f12e1a3799163aff55756011c97b082e78968ae493"
+        },
+        {
+          "path_id": "4407258294816810140",
+          "name": "arm_mesh_tris_LOD0",
+          "bones": 80,
+          "sha256": "1e295fa37cdd06c731152ba9b22bb570ca988ede1b25c91d5c56ff89a95c884e"
+        },
+        {
+          "path_id": "6093937620256498844",
+          "name": "arm_mesh_tris_LOD1",
+          "bones": 80,
+          "sha256": "0d5a16231dc2f17a33d275d7d59f1b0ea32e60532d5c37db9982370865e7badf"
+        },
+        {
+          "path_id": "8781625664976790684",
+          "name": "arm_mesh_tris_LOD1",
+          "bones": 80,
+          "sha256": "86ec2e2f20a5f6c8ecdd284a6b51d99d8fa4cd781c45a4c778dcb57220767f33"
         }
       ],
       "identity_verified": true

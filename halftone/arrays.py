@@ -50,9 +50,16 @@ def apply_arrays(config,mapping_path):
         env=UnityPy.load(str(path)); expected=inventory(env)
         by_id={key(o.assets_file.name,o.path_id):o for o in env.objects}; changes=[]
         for mapping in selected:
-            obj=by_id[mapping['id']]; array=obj.read()
+            obj=by_id[mapping['id']]
+            if obj.type.name!='Texture2DArray': raise ValueError('Expected a reviewed texture array')
+            array=obj.read()
+            if array.m_Name!=mapping['name'] or array.m_Depth!=len(mapping['categories']):
+                raise ValueError('Texture array identity or layer count changed')
             if array.m_Format!=109: raise ValueError('Unsupported source array graphics format')
-            original=data(array); stride=array.m_DataSize//array.m_Depth
+            original=data(array)
+            if hashlib.sha256(original).hexdigest()!=mapping['source_sha256']:
+                raise ValueError('Texture array contents changed; review layer order')
+            stride=array.m_DataSize//array.m_Depth
             record={'id':mapping['id'],'name':array.m_Name,'width':array.m_Width,'height':array.m_Height,
                     'depth':array.m_Depth,'mips':array.m_MipCount,'source_format':109,'output_format':4,'layers':[]}
             chunks=[]

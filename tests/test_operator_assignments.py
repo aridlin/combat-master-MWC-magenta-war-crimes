@@ -5,8 +5,8 @@ from operators.assignments import catalogue,validate,save_plan,load_plan
 
 class Assignments(unittest.TestCase):
     def test_every_operator_has_one_verified_identity(self):
-        targets,_=catalogue();self.assertEqual(len(targets),32)
-        self.assertEqual(len({x['prefab_guid'] for x in targets}),32)
+        targets,_=catalogue();self.assertEqual(len(targets),34)
+        self.assertEqual(len({x['prefab_guid'] for x in targets}),34)
         dozer=next(x for x in targets if x['id']=='operator_30')
         self.assertEqual(dozer['name'],'Dozer');self.assertEqual(dozer['internal_name'],'30.VinniePuh')
         self.assertTrue(all(x['identity_verified'] and x['renderers'] for x in targets))

@@ -2,6 +2,43 @@
 #include <algorithm>
 
 namespace mwc_window {
+#ifndef _WIN32
+// EWMH expects straight ARGB pixels in Xlib's native longs.
+inline void set_icon(ft::ImageHandle* image) {
+    if (!image || !image->gui || !image->gui->_impl) return;
+    auto* src=static_cast<ftui::internal::LinuxImage*>(image->gui->_impl)->surface;
+    int w=cairo_image_surface_get_width(src), h=cairo_image_surface_get_height(src);
+    if(w<=0 || h<=0) return;
+    std::vector<unsigned long> icons;
+    for(int n : {32, 64, 128}) {
+        auto* dst=cairo_image_surface_create(CAIRO_FORMAT_ARGB32,n,n);
+        auto* cr=cairo_create(dst);
+        double scale=double(n)/std::max(w,h);
+        cairo_translate(cr,(n-w*scale)/2,(n-h*scale)/2);
+        cairo_scale(cr,scale,scale);
+        cairo_set_source_surface(cr,src,0,0);
+        cairo_pattern_set_filter(cairo_get_source(cr),CAIRO_FILTER_BEST);
+        cairo_paint(cr);
+        cairo_destroy(cr);
+        cairo_surface_flush(dst);
+        auto* pixels=reinterpret_cast<uint32_t*>(cairo_image_surface_get_data(dst));
+        if(pixels) {
+            icons.push_back(n); icons.push_back(n);
+            for(int i=0;i<n*n;++i) {
+                unsigned v=pixels[i], a=v>>24;
+                auto channel=[&](int shift){return a ? std::min(255u,(((v>>shift)&255)*255+a/2)/a) : 0u;};
+                icons.push_back((a<<24)|(channel(16)<<16)|(channel(8)<<8)|channel(0));
+            }
+        }
+        cairo_surface_destroy(dst);
+    }
+    auto& p=ftui::internal::g_platform;
+    XChangeProperty(p.display,p.window,XInternAtom(p.display,"_NET_WM_ICON",False),
+                    XA_CARDINAL,32,PropModeReplace,
+                    reinterpret_cast<unsigned char*>(icons.data()),icons.size());
+}
+#endif
+
 struct Rect { int x,y,w,h; };
 // All coordinates are native pixels, including monitors left/above the primary.
 inline Rect fit(Rect work,int width,int height,int top=0,int bottom=0,int side=0) {

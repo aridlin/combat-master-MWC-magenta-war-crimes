@@ -82,6 +82,9 @@ int main(int argc,char**argv){
  if(!ft::create_window(c))return 2;
  mwc_window::place(work_area,maximize);
  auto seal=ft::load_image((home/"branding/fishguy-sticker.png").u8string().c_str());
+#ifndef _WIN32
+ mwc_window::set_icon(seal);
+#endif
  auto reload_previews=[&]{
   for(auto&m:mods){if(m.image)ft::free_image(m.image);auto local=state/"previews"/(m.id+".png");bool imported=fs::exists(local);m.image=ft::load_image((imported?local:home/fs::u8path(m.thumbnail)).u8string().c_str());if(imported){m.thumb_w=640;m.thumb_h=480;}}
   for(auto&m:operator_models){if(m.image)ft::free_image(m.image);m.image=nullptr;auto local=state/"previews"/(m.id+".png");if(fs::exists(local)){m.image=ft::load_image(local.u8string().c_str());m.thumb_w=480;m.thumb_h=600;}else if(!m.thumbnail.empty())m.image=ft::load_image((home/fs::u8path(m.thumbnail)).u8string().c_str());}

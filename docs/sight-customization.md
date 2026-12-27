@@ -2,10 +2,10 @@
 
 The inspected English localization identifies Steg Spikes as scope 33,
 Dino_Ironsight. The reticle item GUIDs were resolved through the game's asset
-catalog and bundle containers. The map covers 48 named reticle items across
+catalog and bundle containers. The map covers 51 mapped reticle items across
 root/root, src/weapons/weapons, and src/weapons/attachments.
 
-The module replaces 38 reticle pictures with the existing Sun pixels. Reflex
+The module replaces 41 reticle pictures with the existing Sun pixels. Reflex
 and sniper variants use reflex Sun (264); ACOG variants use ACOG Sun (518).
 Red Dot, Red Arrow, Toxic Tris, Blue Dot, Circle Dot, Sun and Pulse remain
 byte-exact, including duplicated names in different families. Semi-Circle Dot
@@ -17,6 +17,8 @@ original mesh objects remain intact. Its old luminous dots are hidden. Existing
 AimPoint, transforms, attachment data, zoom, scripts, animations and collision
 remain byte-exact. The new front-post top is aligned to the inspected AimPoint
 height (0.0147 m); game-visible ADS alignment is not yet verified.
+
+Build 27682149 adds reflex 274, ACOG 526 and sniper 784. The English table duplicates the description key for 526, so the sniper entry uses its internal racing name. GUIDs and texture IDs identify all three.
 
 Use only offline or explicitly authorized environments. This is an asset
 replacement, not a modding API supplied by the developer. No process injection

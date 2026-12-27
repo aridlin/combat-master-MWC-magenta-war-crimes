@@ -62,8 +62,10 @@ def classify(config):
                 categories={'wood'}
             elif 'metal' in n and 'glass' in n:
                 categories={'glass'} if 'trans' in n else {'sheet_metal'}
+        if material['bundle'].startswith('src/blueprints/') and config.get('coverage_mode')=='all_surface_albedo':
+            name=material['name']
             if any(name == known or name.startswith(known+'_') for known in known_characters):
-                categories = {'characters'} if categories != {'weapons'} else {'characters','weapons'}
+                categories = {'characters'}
             if re.search(config.get('weapon_name_regex', r'(?!)'), name):
                 # A weapon decorated with an operator theme remains a weapon:
                 # ButterflyKnife_Frogman and BenelliM2_*_Angel are orange.

@@ -13,6 +13,7 @@ from halftone.pipeline import build_id
 from catgun.bundle import new_object
 from .pixels import faces,NAMES
 TARGETS={
+ 'src/maps/brmap_pokrovsk_s':['Skybox_Sunset_Pokrovsk','Skybox_Day_Pokrovsk','Skybox_v2_Pokrovsk'],
  'src/maps/maps':['Skybox_v2_BR','Skybox','mossymountains'],
  'src/maps/brmap_oilplatforms_s':['Mat_Skybox_Sunset_BR','skybox_day_BR'],
  'src/maps/map_depot_s':['Skybox_Depot'],

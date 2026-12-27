@@ -75,6 +75,14 @@ def check(settings):
     return {'files':results,'reticles_replaced':manifest['reticles_replaced'],'protected_names':sorted(KEEP),'in_game_tested':False}
 
 
+def mapped_texture(env, item):
+    target=item['texture']
+    matches=[o for o in env.objects if o.type.name=='Texture2D' and o.path_id==target['id']]
+    if len(matches)!=1 or matches[0].peek_name()!=target['name']:
+        raise ValueError('Reticle texture no longer matches the catalogue: '+target['name'])
+    return matches[0]
+
+
 def build(config,settings):
     build_id(config);out=Path(settings['output']);out.mkdir(parents=True,exist_ok=True)
     if (out/'manifest.json').exists():raise ValueError('Choose a fresh sight output directory')
@@ -82,7 +90,7 @@ def build(config,settings):
     mapping=json.loads(Path(settings['mapping']).read_text());base=Path(config['bundle_root']);sun={}
     for identifier in [264,518]:
         d=next(d for d in mapping if d['id']==identifier);e=UnityPy.load(str(base/d['bundle']))
-        o=next(o for o in e.objects if o.type.name=='Texture2D' and o.peek_name()==d['texture']['name']);sun[identifier]=o.read().image.convert('RGBA');sun[identifier].save(out/f'sun-{identifier}.png');del e;gc.collect()
+        o=mapped_texture(e,d);sun[identifier]=o.read().image.convert('RGBA');sun[identifier].save(out/f'sun-{identifier}.png');del e;gc.collect()
     result={'files':[],'reticles_replaced':0,'in_game_tested':False,'keep':sorted(KEEP)}
     for rel,expected_hash in settings['sources'].items():
         source=base/rel
@@ -93,7 +101,7 @@ def build(config,settings):
         objects={key(o.assets_file.name,o.path_id):o for o in env.objects};changes={};added=[]
         for d in mapping:
             if not settings.get('reticles',True) or d['bundle']!=rel or d['label'] in KEEP:continue
-            obj=next(o for o in env.objects if o.type.name=='Texture2D' and o.peek_name()==d['texture']['name']);reference=518 if 512<=d['id']<768 else 264
+            obj=mapped_texture(env,d);reference=518 if 512<=d['id']<768 else 264
             change_texture(obj,sun[reference]);changes[key(obj.assets_file.name,obj.path_id)]={'kind':'reticle','id':d['id'],'name':d['label'],'reference':f'sun-{reference}.png'};result['reticles_replaced']+=1
         if rel=='src/weapons/attachments' and settings.get('iron',True):
             original=list(env.objects);names={o.path_id:o.peek_name() for o in original if o.type.name=='GameObject'}

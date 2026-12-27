@@ -51,11 +51,19 @@ def build(config,settings):
     shutil.copyfile(source,backup);env=UnityPy.load(str(backup))
     matches=[o for o in env.objects if o.type.name=='Material' and o.peek_name()==MATERIAL]
     if len(matches)!=1:raise ValueError('Unexpected helicopter glass material count')
-    obj=matches[0];count=0
+    obj=matches[0]
+    names={o.path_id:o.peek_name() for o in env.objects if o.type.name=='GameObject'}
+    levels={f'MH6LittleBird_Body_LOD{i}':0 for i in range(3)}
     for o in env.objects:
-        if o.type.name in ['MeshRenderer','SkinnedMeshRenderer']:
-            count+=any(p.m_FileID==0 and p.m_PathID==obj.path_id for p in o.read().m_Materials)
-    if count!=21:raise ValueError('Unexpected Little Bird glass renderer layout')
+        if o.type.name not in ('MeshRenderer','SkinnedMeshRenderer'):continue
+        renderer=o.read()
+        if not any(p.m_FileID==0 and p.m_PathID==obj.path_id for p in renderer.m_Materials):continue
+        name=names.get(renderer.m_GameObject.m_PathID)
+        if name not in levels or o.type.name!='MeshRenderer' or renderer.m_GameObject.m_FileID:
+            raise ValueError('Unexpected Little Bird glass owner')
+        levels[name]+=1
+    if set(levels.values())!={9}:raise ValueError('Expected nine Little Bird bodies per LOD for build 27682149')
+    count=sum(levels.values())
     oid=key(obj.assets_file.name,obj.path_id);obj.save_typetree(clear_glass(obj.read_typetree()))
     output=out/RELATIVE;output.parent.mkdir(parents=True,exist_ok=True);temp=output.with_name(output.name+'.partial');temp.write_bytes(env.file.save(packer='lz4'));temp.replace(output);del env;gc.collect()
     dump(out/'manifest.json',{'backup':str(backup.resolve()),'output':str(output.resolve()),'material':oid,'glass_render_bindings':count,'source_sha256':digest(backup),'output_sha256':digest(output)})

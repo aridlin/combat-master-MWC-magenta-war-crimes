@@ -116,10 +116,16 @@ def managed_files(config):
             if f.read(8)==b'UnityFS\0':files.append(rel)
     return files
 
+def check_snapshot_build(config,saved):
+    if saved.get('build_id')!=config['expected_build_id']:
+        raise ValueError('Backups belong to another Steam build. Keep them and choose a new state directory.')
+
+
 def snapshot(config,state,adopt=None):
     path=state/'state.json'
     if path.exists():
         saved=json.loads(path.read_text())
+        check_snapshot_build(config,saved)
         if saved['bundle_root']!=config['bundle_root']:raise ValueError('This backup directory belongs to another installation')
         return saved
     root=Path(config['bundle_root']);files=managed_files(config);originals={};current={}
@@ -349,6 +355,9 @@ def execute(request):
     with locked(state):
         if game_running(Path(config['bundle_root']).parents[2]):raise ValueError('Close Combat Master before applying changes')
         os.chdir(state) # legacy safe_output confines generated files to CWD
+        saved_path=state/'state.json'
+        if saved_path.exists():
+            check_snapshot_build(config,json.loads(saved_path.read_text()))
         recover(config,state)
         saved=snapshot(config,state,request.get('adopt'));verify_current(config,state,saved)
         from operators.styles import normalize as appearance_defaults

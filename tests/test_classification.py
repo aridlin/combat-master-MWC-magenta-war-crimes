@@ -30,6 +30,22 @@ class ClassificationSafety(unittest.TestCase):
     def material(self,name,slot='_BaseMap',oid='CAB-test:20'):
         return {'id':oid,'name':name,'properties':[{'slot':slot,'texture':'CAB-test:10','scale':[1,1],'offset':[0,0]}]}
 
+    def test_trailer_is_a_surface_and_trail_remains_an_effect(self):
+        self.config.update(coverage_mode='all_surface_albedo',fallback_category='concrete')
+        self.assertEqual(self.run_fixture([self.material('Trailer_v1_s2')])['action'],'replace')
+        self.assertEqual(self.run_fixture([self.material('BulletTrail')])['action'],'preserve')
+
+    def test_mixed_map_surface_cannot_inherit_weapon_from_blueprint(self):
+        self.config.update(coverage_mode='all_surface_albedo',fallback_category='concrete')
+        blueprint=dict(bundle='src/blueprints/racing',source='',textures=[],renderers=[],errors=[],
+                       materials=[self.material('HenryX_Receiver_01',oid='gun')])
+        blueprint['materials'][0]['properties']=[]
+        scene=dict(bundle='src/maps/example',source='',textures=[self.texture],renderers=[],errors=[],
+                   materials=[self.material('M_Container_a_Wood')])
+        for bundles in ([blueprint,scene],[scene,blueprint]):
+            with patch('halftone.classify.load_scan',return_value=bundles):
+                self.assertEqual(classify(self.config)['assets'][0]['category'],'wood')
+
     def test_supported_albedo_is_classified(self):
         r=self.run_fixture([self.material('ConcreteWall')])
         self.assertEqual((r['action'],r['category']),('replace','concrete'))

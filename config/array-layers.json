@@ -1,7 +1,7 @@
 {
   "arrays": [
     {
-      "id": "CAB-e501bd45440235ffda6f72797d1da628.sharedAssets:127",
+      "id": "CAB-e501bd45440235ffda6f72797d1da628.sharedAssets:65",
       "bundle": "src/maps/brmap_oilplatforms_s",
       "name": "TexArray_256",
       "categories": [
@@ -17,10 +17,11 @@
         "sheet_metal",
         "concrete",
         "sheet_metal"
-      ]
+      ],
+      "source_sha256": "1007d9db5dfc0f8f024404264664ac5dae033efd19f7a858926d92abd5a1091f"
     },
     {
-      "id": "CAB-e501bd45440235ffda6f72797d1da628.sharedAssets:128",
+      "id": "CAB-e501bd45440235ffda6f72797d1da628.sharedAssets:66",
       "bundle": "src/maps/brmap_oilplatforms_s",
       "name": "TexArray_2048",
       "categories": [
@@ -28,10 +29,11 @@
         "concrete",
         "sheet_metal",
         "sheet_metal"
-      ]
+      ],
+      "source_sha256": "a39f86cc73372a0dd93f330d77bcddc2b7a76d75aaacb8b45556625b67125650"
     },
     {
-      "id": "CAB-e501bd45440235ffda6f72797d1da628.sharedAssets:129",
+      "id": "CAB-e501bd45440235ffda6f72797d1da628.sharedAssets:67",
       "bundle": "src/maps/brmap_oilplatforms_s",
       "name": "TexArray_512",
       "categories": [
@@ -44,10 +46,11 @@
         "concrete",
         "concrete",
         "wood"
-      ]
+      ],
+      "source_sha256": "61dd9acf818f00100bb7dd0db2502e32e6be3c4970e3cc4f9258121cc66535ba"
     },
     {
-      "id": "CAB-e501bd45440235ffda6f72797d1da628.sharedAssets:130",
+      "id": "CAB-e501bd45440235ffda6f72797d1da628.sharedAssets:68",
       "bundle": "src/maps/brmap_oilplatforms_s",
       "name": "TexArray_1024",
       "categories": [
@@ -76,8 +79,25 @@
         "sheet_metal",
         "sheet_metal",
         "wood"
+      ],
+      "source_sha256": "cd2890b4ea0b82ad81ff49d31e37a8907f3c9e2d9c9b875c02f62ce3c1981fce"
+    },
+    {
+      "id": "CAB-bb50ae8366f316a02176f1becfcd4178.sharedAssets:816",
+      "bundle": "src/maps/brmap_pokrovsk_s",
+      "name": "MicroSplatConfig_diff_tarray",
+      "source_sha256": "fc8c05b1f76afa84421feb6c96a762cdd8befa6b4ed2797a815c44f748f6e258",
+      "categories": [
+        "vegetation",
+        "dirt",
+        "vegetation",
+        "dirt",
+        "dirt",
+        "dirt",
+        "dirt",
+        "dirt"
       ]
     }
   ],
-  "mapping_method": "Inspected source layer contact sheet; obvious wood/concrete/metal layers classified, mixed or unknown layers use neutral concrete fallback. This is a whole-layer approximation, not semantic segmentation within atlases."
+  "mapping_method": "Inspected source layer contact sheet; obvious wood/concrete/metal layers classified, mixed or unknown layers use neutral concrete fallback. This is a whole-layer approximation, not semantic segmentation within atlases. Pokrovsk MicroSplat uses the diffuse array only. Its green ground cover is vegetation and the rock, soil and sand layers are dirt."
 }

@@ -8,7 +8,7 @@ __pycache__/
 /active-halftone.json
 /catgun.local.json
 /backups/
-/experiments/
+/experiments
 /reports/
 /media/
 /light_dot_textures/
@@ -46,3 +46,4 @@ UnityPlayer.*
 /installer/test-work
 
 /model_import/__pycache__/
+/.mwc-storage.json

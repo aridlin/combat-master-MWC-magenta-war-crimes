@@ -11,7 +11,7 @@ def names(path):
     env=UnityPy.load(str(path));return {o.peek_name() for o in env.objects if o.type.name=='GameObject'}
 def main():
     p=Path(sys.argv[1]).resolve();original=Path(sys.argv[2]).resolve();p.mkdir(parents=True,exist_ok=True);os.chdir(p)
-    work=p/'fixture';work.mkdir(exist_ok=True);saved={'originals':{},'installed':{}};config=json.loads((R/'config/preset.json').read_text());config['app_manifest']=str(p/'manifest.acf');Path(config['app_manifest']).write_text('"buildid" "24397779"')
+    work=p/'fixture';work.mkdir(exist_ok=True);saved={'originals':{},'installed':{}};config=json.loads((R/'config/preset.json').read_text());config['app_manifest']=str(p/'manifest.acf');Path(config['app_manifest']).write_text('"buildid" "{}"'.format(config["expected_build_id"]))
     config['bundle_root']=str(work)
     state=p/'state';state.mkdir(exist_ok=True)
     for rel in ('src/weapons/weapons','src/weapons/attachments','root/root','src/src'):

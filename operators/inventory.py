@@ -10,18 +10,20 @@ from pathlib import Path
 import UnityPy
 
 
-def inspect(bundle_root):
+def inspect(bundle_root, *, first_person=False):
     bundle_root=Path(bundle_root)
     data=UnityPy.load(str(bundle_root.parents[1]/'data.unity3d'))
     script=next(o.path_id for o in data.objects if o.type.name=='MonoScript' and o.read().m_ClassName=='OperatorInfo')
-    english=next(o.get_raw_data() for o in data.objects if o.assets_file.name=='resources.assets' and o.path_id==5335)
+    english=next(o.get_raw_data() for o in data.objects if o.assets_file.name=='resources.assets' and o.path_id==5512 and b"0.Locx_English" in o.get_raw_data()[:64])
     names={}
     for match in re.finditer(rb'gd_operators_operator_(\d+)_name',english):
         offset=(match.end()+3)//4*4
         size=struct.unpack_from('<I',english,offset)[0]
         if size>4096:raise ValueError('Unexpected localized operator name size')
         names[int(match[1])]=english[offset+4:offset+4+size].decode('utf8')
-    env=UnityPy.load(str(bundle_root/'src/thrid_person'))
+    bundle='src/first_person' if first_person else 'src/thrid_person'
+    guid_offset=104 if first_person else 128
+    env=UnityPy.load(str(bundle_root/bundle))
     objects={o.path_id:o for o in env.objects}
     transforms={o.path_id:o.read_typetree() for o in env.objects if o.type.name=='Transform'}
     by_go={t['m_GameObject']['m_PathID']:i for i,t in transforms.items()}
@@ -53,10 +55,10 @@ def inspect(bundle_root):
         if identity>>24!=2:raise ValueError('Unexpected operator identity namespace')
         identifier=identity&0xffffff
         if not name.startswith(str(identifier)+'.'):raise ValueError('Operator identity/name mismatch')
-        guid=raw[offset+128:offset+144].hex();prefab=prefabs.get(guid)
+        guid=raw[offset+guid_offset:offset+guid_offset+16].hex();prefab=prefabs.get(guid)
         if not prefab:raise ValueError('Operator prefab not found: '+name)
         owned=[{'path_id':str(r.path_id),'name':n,'bones':len(t['m_Bones']),'sha256':hashlib.sha256(r.get_raw_data()).hexdigest()} for root,r,t,n in renderers if root==prefab.path_id]
         if not owned:raise ValueError('Operator has no owned skinned renderers: '+name)
-        result.append({'id':'operator_'+str(identifier),'name':names.get(identifier,name.split('.',1)[1]),'internal_name':name,'bundle':'src/thrid_person','prefab_guid':guid,'prefab_path_id':str(prefab.path_id),'resource_path_id':str(o.path_id),'renderers':owned,'identity_verified':True})
-    if len(result)!=32 or len({x['id'] for x in result})!=len(result):raise ValueError('Expected 32 unique operator records for this game build')
+        result.append({'id':'operator_'+str(identifier),'name':names.get(identifier,name.split('.',1)[1]),'internal_name':name,'bundle':bundle,'prefab_guid':guid,'prefab_path_id':str(prefab.path_id),'resource_path_id':str(o.path_id),'renderers':owned,'identity_verified':True})
+    if {x['id'] for x in result}!={f'operator_{i}' for i in range(34)} or len(result)!=34:raise ValueError('Expected 34 unique operator records for this game build')
     return sorted(result,key=lambda x:int(x['id'].split('_')[1]))

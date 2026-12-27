@@ -1,5 +1,5 @@
 {
-  "build_id": "24397779",
+  "build_id": "27682149",
   "operators": [
     {
       "id": "operator_0",
@@ -8,7 +8,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "aba2f01f388246e43a88751dbf70d89e",
       "prefab_path_id": "-2872247247995537336",
-      "resource_path_id": "4724",
+      "resource_path_id": "4865",
       "renderers": [
         {
           "path_id": "272128706882762824",
@@ -38,7 +38,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "8de509ac534cff242a973fbe043488fd",
       "prefab_path_id": "-4414853880939760334",
-      "resource_path_id": "4725",
+      "resource_path_id": "4866",
       "renderers": [
         {
           "path_id": "-1421260684441832142",
@@ -68,7 +68,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "a644fc7e6d8a55b478d8868ead815f05",
       "prefab_path_id": "-6042655726633068389",
-      "resource_path_id": "4736",
+      "resource_path_id": "4877",
       "renderers": [
         {
           "path_id": "-2816441216388802405",
@@ -98,7 +98,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "fe258caf109dc444ba611fe807277579",
       "prefab_path_id": "-7283877313824420881",
-      "resource_path_id": "4747",
+      "resource_path_id": "4888",
       "renderers": [
         {
           "path_id": "-7310829552623481873",
@@ -128,7 +128,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "33bbf42e4783a664caaab0cd1781974f",
       "prefab_path_id": "5353809917858554369",
-      "resource_path_id": "4750",
+      "resource_path_id": "4893",
       "renderers": [
         {
           "path_id": "-7266098946933841407",
@@ -158,7 +158,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "687ed30b924c1e043b224cbaf3cec0cd",
       "prefab_path_id": "-2967145479833682436",
-      "resource_path_id": "4751",
+      "resource_path_id": "4894",
       "renderers": [
         {
           "path_id": "-6734478272208994820",
@@ -188,7 +188,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "cfb8e11810285da488443b7d5461f066",
       "prefab_path_id": "-4059072410995254944",
-      "resource_path_id": "4752",
+      "resource_path_id": "4895",
       "renderers": [
         {
           "path_id": "-3807554716910610080",
@@ -224,7 +224,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "f67388d0e0d70470f8ccab27a1cd0800",
       "prefab_path_id": "3134184153119105675",
-      "resource_path_id": "4753",
+      "resource_path_id": "4896",
       "renderers": [
         {
           "path_id": "-3786234331230002549",
@@ -260,7 +260,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "0261bc916fb37cf4aa73926abcc44bcd",
       "prefab_path_id": "4735852568554799782",
-      "resource_path_id": "4754",
+      "resource_path_id": "4897",
       "renderers": [
         {
           "path_id": "-7428233909819506010",
@@ -326,7 +326,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "806939c1c03ec4eaa99f324fabe91244",
       "prefab_path_id": "4832041467555943070",
-      "resource_path_id": "4755",
+      "resource_path_id": "4898",
       "renderers": [
         {
           "path_id": "-6964615630700670306",
@@ -362,7 +362,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "46e94fb3dfe0747c0ad20c7d53a45fb4",
       "prefab_path_id": "2509974413219318774",
-      "resource_path_id": "4726",
+      "resource_path_id": "4867",
       "renderers": [
         {
           "path_id": "-6118496052891890698",
@@ -392,7 +392,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "92af124bb18ef406c9a3e8a260e2496d",
       "prefab_path_id": "-6607508486061928293",
-      "resource_path_id": "4727",
+      "resource_path_id": "4868",
       "renderers": [
         {
           "path_id": "-8941098310970027877",
@@ -524,7 +524,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "88ea363b1d3bd8c4fa8491742a5e3651",
       "prefab_path_id": "7167487951288280935",
-      "resource_path_id": "4728",
+      "resource_path_id": "4869",
       "renderers": [
         {
           "path_id": "-8893405782129105049",
@@ -644,7 +644,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "67c50a1fb6564497fae8ffde63f7d3d6",
       "prefab_path_id": "-294209182140584150",
-      "resource_path_id": "4729",
+      "resource_path_id": "4870",
       "renderers": [
         {
           "path_id": "-3367990904003416278",
@@ -686,7 +686,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "c0428cd4812cf454faff7d2b0b6ca4c5",
       "prefab_path_id": "6936218418171104522",
-      "resource_path_id": "4730",
+      "resource_path_id": "4871",
       "renderers": [
         {
           "path_id": "-3606654082344268534",
@@ -722,7 +722,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "904a36cfe2d944fa0bb97a7b1b31eeab",
       "prefab_path_id": "441885534447490721",
-      "resource_path_id": "4731",
+      "resource_path_id": "4872",
       "renderers": [
         {
           "path_id": "3139027967592060577",
@@ -752,7 +752,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "2d48ac39e75f548699feb04227136b99",
       "prefab_path_id": "3501109992250563971",
-      "resource_path_id": "4732",
+      "resource_path_id": "4873",
       "renderers": [
         {
           "path_id": "339717277391084931",
@@ -788,7 +788,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "266f7211c3812486f8c21123f9c3d99f",
       "prefab_path_id": "1868517304778591509",
-      "resource_path_id": "4733",
+      "resource_path_id": "4874",
       "renderers": [
         {
           "path_id": "-8537491892514550507",
@@ -824,7 +824,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "d2df1ee5f99c86844957bd828b909b31",
       "prefab_path_id": "8626636587485790178",
-      "resource_path_id": "4734",
+      "resource_path_id": "4875",
       "renderers": [
         {
           "path_id": "-8694189371082506270",
@@ -1268,7 +1268,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "15f75a3e0e5020648b8e966686be008a",
       "prefab_path_id": "6247376516348604199",
-      "resource_path_id": "4735",
+      "resource_path_id": "4876",
       "renderers": [
         {
           "path_id": "-6755558597276897497",
@@ -1298,7 +1298,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "b4167612879c18a47bfeb04c0ad2d795",
       "prefab_path_id": "-4959584457374260501",
-      "resource_path_id": "4737",
+      "resource_path_id": "4878",
       "renderers": [
         {
           "path_id": "-1089203426372967701",
@@ -1328,7 +1328,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "e81d891f430af452ca5672e00b5bb42c",
       "prefab_path_id": "-2934368602400615977",
-      "resource_path_id": "4738",
+      "resource_path_id": "4879",
       "renderers": [
         {
           "path_id": "-8585989698797825577",
@@ -1460,7 +1460,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "4165d6387aeef3a4496549016b102f68",
       "prefab_path_id": "-6706940250642509782",
-      "resource_path_id": "4739",
+      "resource_path_id": "4880",
       "renderers": [
         {
           "path_id": "-6874565219897438166",
@@ -1610,7 +1610,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "f8d78bffb0508124a84d2f81d4c6501a",
       "prefab_path_id": "4055028155874700781",
-      "resource_path_id": "4740",
+      "resource_path_id": "4881",
       "renderers": [
         {
           "path_id": "-6777089455745045011",
@@ -1658,7 +1658,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "7e634e9c0f3c271408e6a491d0746caf",
       "prefab_path_id": "-5542247320218333622",
-      "resource_path_id": "4741",
+      "resource_path_id": "4882",
       "renderers": [
         {
           "path_id": "-6495618844186407350",
@@ -1706,7 +1706,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "a42ac6e4f589bee4dadb1ca8778f1295",
       "prefab_path_id": "6072471740867615895",
-      "resource_path_id": "4742",
+      "resource_path_id": "4883",
       "renderers": [
         {
           "path_id": "-5939818142031995753",
@@ -1754,7 +1754,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "5f4cd6399fb8bb44eae21ff3529f3392",
       "prefab_path_id": "-6623911125368023658",
-      "resource_path_id": "4743",
+      "resource_path_id": "4884",
       "renderers": [
         {
           "path_id": "-8823353133473639018",
@@ -1802,13 +1802,13 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "5decd879c7f9f6a4d9e8c123f37d8339",
       "prefab_path_id": "1173408940023802868",
-      "resource_path_id": "4744",
+      "resource_path_id": "4885",
       "renderers": [
         {
           "path_id": "-7830870498312000524",
           "name": "soldier:Solder_LOD1",
           "bones": 83,
-          "sha256": "e515faecc5cfbfc6451a3582c731e8fad9389a89641721340b5658d9c4437c10"
+          "sha256": "ffa94ecf81ceec2eca4135d7695efe5b1578ec165123c4dd6802fea700fbb832"
         },
         {
           "path_id": "-7588849007578190860",
@@ -1862,7 +1862,7 @@
           "path_id": "4552976210381237236",
           "name": "soldier:Solder_LOD0",
           "bones": 83,
-          "sha256": "db4dd03ace971610a089560efe6a09cab68a675dd70203f10d363ff4525f0b2a"
+          "sha256": "9ae0a748000322f8a3384d253a82317427a843918b68b93cf6f1cf1632b9ff82"
         },
         {
           "path_id": "5793519441961217012",
@@ -1880,7 +1880,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "aabd34bb08cd3c04c84a9bc1dac4e880",
       "prefab_path_id": "-191035454435859860",
-      "resource_path_id": "4745",
+      "resource_path_id": "4886",
       "renderers": [
         {
           "path_id": "-8460762166139395476",
@@ -2324,7 +2324,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "33943f22abf6854488476598454dc5c0",
       "prefab_path_id": "-1391504138908329655",
-      "resource_path_id": "4746",
+      "resource_path_id": "4887",
       "renderers": [
         {
           "path_id": "6290783775389391177",
@@ -2354,7 +2354,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "7024d24a52c78664491512909e052015",
       "prefab_path_id": "7890776869784536164",
-      "resource_path_id": "4748",
+      "resource_path_id": "4889",
       "renderers": [
         {
           "path_id": "-7898010807744904092",
@@ -2438,7 +2438,7 @@
       "bundle": "src/thrid_person",
       "prefab_guid": "e3c4d16adb7c9ab43830e23b1fef63ba",
       "prefab_path_id": "-4543807667997044951",
-      "resource_path_id": "4749",
+      "resource_path_id": "4890",
       "renderers": [
         {
           "path_id": "-2077819392070512855",
@@ -2475,6 +2475,552 @@
           "name": "soldier:Solder_LOD0",
           "bones": 83,
           "sha256": "f11432bc6b680b8c1f876c5eef210c60145114ab7fd48448feec4e95c955e616"
+        }
+      ],
+      "identity_verified": true
+    },
+    {
+      "id": "operator_32",
+      "name": "Mercy Racer",
+      "internal_name": "32.AngelRacer",
+      "bundle": "src/thrid_person",
+      "prefab_guid": "a06fb9ff5d69a764181b964c7ae5a8f7",
+      "prefab_path_id": "-3538250634392146732",
+      "resource_path_id": "4891",
+      "renderers": [
+        {
+          "path_id": "-8187401492400214828",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "91fd23baca5287ab3d98cf0e7b00128c55e0ec910cf945c78cfc97d944804697"
+        },
+        {
+          "path_id": "-7722478144081793836",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "54e2e27bc57b5427abc6bfd69a0af1f0e1609a638baa5d2705719c10c9ea4796"
+        },
+        {
+          "path_id": "-7299460804680651564",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "fe4f84c55d21db92f5743b98f8ad761a3d076680ebaa8107a0f7facce59ed818"
+        },
+        {
+          "path_id": "-6799671333402546988",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "1fd80cd424df7d103124076ecb6506917b7e76acfa6fe875b735a6fbd8f6ae8c"
+        },
+        {
+          "path_id": "-6781855510377763628",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "570cabf220d2f271587ce5dbc68cb4d133fcf20fb7ecf0e110db69df19046b15"
+        },
+        {
+          "path_id": "-6685085118724805420",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "fe16ff67eebd092d8e91b57d0b841c73e9cc1024ff82480e0810faab220e07d4"
+        },
+        {
+          "path_id": "-6598450491157812012",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "af92cf631649eeb36eff9c1c23257c68fad023888cc57b9fe40e8a193f85b5c6"
+        },
+        {
+          "path_id": "-5894230820463088428",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "04a114510e85c7e46872aab7c598941f8e1a52ca751ec65fb57c4c9ea1a90239"
+        },
+        {
+          "path_id": "-5683841483698967340",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "c0857d65f49653f71618d2c7fc18216329c56e4be4dd86e4ca6739c79a2f5835"
+        },
+        {
+          "path_id": "-5598250139006374700",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "b8b95bd06345e089d47f5eda9e46703e08a8c1246406f5bfe5bd58d2ecad14de"
+        },
+        {
+          "path_id": "-5596637347023196972",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "17e3984d68c5c0fa30f6827b20d68dfa1e31f7748a24703bc6ea574340add82c"
+        },
+        {
+          "path_id": "-5489582733093409580",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "a195a4e740ce908744bdf3a205f422640e4a7d464b9a466bb89b5af1279d96d5"
+        },
+        {
+          "path_id": "-5394754603621716780",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "97d32bfdaec3c342c908a79a35169217a5ae1624371333f5746212fe2c6145c0"
+        },
+        {
+          "path_id": "-4821329387360719660",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "bb1978c635c022bdc208292167ae227360c84e65fcdfb04cc30f719c2fdbf560"
+        },
+        {
+          "path_id": "-4370506952679396140",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "6b551515e15b368fd2cc5180249af87e059a096442bb21e03e02c31807656d8e"
+        },
+        {
+          "path_id": "-4271466175257809708",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "d2cdef2017ae97c40689878e59d81acfbe3c2c9aa8b2ecf8480e5ee507293b1f"
+        },
+        {
+          "path_id": "-4043570053306553132",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "7417e3cd1fc4671dd9eef999dfa96ddb744fad1ec490289ec6d113cc858dd547"
+        },
+        {
+          "path_id": "-3791520777213612844",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "3ef242c98932d3f4257f39c1e1db9b4892ef0dac17a96f223a0ce9a965378360"
+        },
+        {
+          "path_id": "-3436348578099204908",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "9542101fafad6e4f297738f0ffafc0161fdf52aab5f2c3ebe9a702ca3e6c5e2c"
+        },
+        {
+          "path_id": "-2913776902734648108",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "e1e8a862ba75c487979568e880710e0671530a75366a834532ba86b8aad30993"
+        },
+        {
+          "path_id": "-2601505017925047084",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "68f308112ea8482224dc9eb7d4ad826f87b4f848e6543a26777b67c36ac7c8dd"
+        },
+        {
+          "path_id": "-1572257125641720620",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "1c6ff5117e18a1dbb2273cfebdfb98bad5752f5f69235775b87f0577610fa571"
+        },
+        {
+          "path_id": "-1472642621378433836",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "7d2d950fcb17af2c0da3ed75e0b8ff25dc9ba2a503e85da80c5921761cbb96b3"
+        },
+        {
+          "path_id": "-1470333832270222124",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "5ef302a687a18dc46819f0ab44eed1d537d976c4cfc11f5eb719255e2e1341ce"
+        },
+        {
+          "path_id": "-1313116185352639276",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "0701fc0d5768782c71da442fece2b92a6357b5a98b1602b04f41ec24745e94c5"
+        },
+        {
+          "path_id": "-685112003888452396",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "8bba4a4ca79f9a3e32b918ee4f218f9c65e8102be367ed4c852fd1c66e90389f"
+        },
+        {
+          "path_id": "-554214770073703212",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "271a74a48d49914104dcd5aa77c36f34fcf5862b94c7c679d998d3665eb683ae"
+        },
+        {
+          "path_id": "-485502440801735468",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "14d274b2e5392aacc0d2d74104bb5c9259f1761cc80e8c546c37e73953a0a7f9"
+        },
+        {
+          "path_id": "-447931680766006060",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "a1bbf4e9eb374909aa83bc2493023798467a3974af629efeafc7ff1d3511c36d"
+        },
+        {
+          "path_id": "-440938759433065260",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "f3702be7a61bbdb342ac0ddf3a6830daf6a81d349b5ae81fcbfd5bf87991a959"
+        },
+        {
+          "path_id": "-54608987070632748",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "bcddd296f2479eb9538bcb76d26be62301bceef5529b95e83e8b647116dfd401"
+        },
+        {
+          "path_id": "194125084793662676",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "3734546c12a96af53c9211753e6d1c3c528651b88b78e84c531c3146b7a13cda"
+        },
+        {
+          "path_id": "605884005721795796",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "ea62e75cd3e8ae60d89ee63a8fc225bc330cf8c937fa0f7b5d20622eb1f32c08"
+        },
+        {
+          "path_id": "690065087696891092",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "60cfc57d36b457276821c8d7458082e841305df2874e042f4e0c7e74db15a189"
+        },
+        {
+          "path_id": "823950375019310292",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "71b76e30d9bdde3fc77b8d46641cfedfee4de156446f1e1e86963cdc6d16e9ad"
+        },
+        {
+          "path_id": "955608688614403284",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "0e382f5f131e60c4ba5461b463b89dccfe03e5da4d6a67eff09eb2e94041ce80"
+        },
+        {
+          "path_id": "1566373232417402068",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "d79fad9674910b547b1ca1d4dc08ef7c0d0fbeb2d7d82a08bda2c9e0c2229573"
+        },
+        {
+          "path_id": "2193547982054124756",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "75f8be11ab2e5fadf5020bde514fdead21562655bb2b373faa59d9161a3a0f2b"
+        },
+        {
+          "path_id": "2452050057036066004",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "f671716eafe184b22261e08e60174118d3a089580f6e011075e055917bd6012e"
+        },
+        {
+          "path_id": "4437978327732284628",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "69ff6f88a734fb5c91da3abba01ec1f514dd7de599a4b4ce47631c2974fcb4da"
+        },
+        {
+          "path_id": "5138934117013023956",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "bf0ba397336d087dac041ef229dfa66c2be2695112cae358becea39c6a53d234"
+        },
+        {
+          "path_id": "5398281434647653588",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "02cf1f3f8fa3063c840ae18a796a42d3a896cf9a999f6f6d8e42e5527e9cd9e4"
+        },
+        {
+          "path_id": "6084662688931802324",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "d0ef5c0d153e4896c8f626aa32f7ecdd4c3123420a53d70abd401a9a54f813c5"
+        },
+        {
+          "path_id": "6207528825373813972",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "ce61fb34f428c6caaff1979e9ade29c54b126ba5ec6a7cb239f7f7862f0e5add"
+        },
+        {
+          "path_id": "6655352405728062676",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "2b747b0103b5615dc7c5e40ff5ce8d8a1fcb08ab8e40e2a4c20744c32f66637a"
+        },
+        {
+          "path_id": "6918811101941296340",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "bcd7705c75a3c7ef856aa31d9ab07a4993c81542a4d6ab32c2385d71e16c3a8a"
+        },
+        {
+          "path_id": "7859133920648981716",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "fcc464a88fb63b60176190e401aeb5679afe0313b38b72956f1b6542f0162e9f"
+        },
+        {
+          "path_id": "8821305972053732564",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "d47e9768a9cd803ccad4e3539a926dbba3d0984b4445661e3258657b95a35faa"
+        }
+      ],
+      "identity_verified": true
+    },
+    {
+      "id": "operator_33",
+      "name": "Vixen Racer",
+      "internal_name": "33.AngelDevil",
+      "bundle": "src/thrid_person",
+      "prefab_guid": "be964f5b4b2444d459cc86b1f2a3d42b",
+      "prefab_path_id": "-3239803205613474018",
+      "resource_path_id": "4892",
+      "renderers": [
+        {
+          "path_id": "-9040600250436899042",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "219c2e9d1253ab6c77ea44d0b00462b4c0e7bb0ac316020ed20adc4150191df0"
+        },
+        {
+          "path_id": "-8666488253569454306",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "3cb3103ab02a7f69d7c4d941ce35e70acd16822d68ac46b014953994c5f76828"
+        },
+        {
+          "path_id": "-7670030032112931042",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "9449adb25eeec8b4a4b1a1f65579cfdcfcebceb0b0147a663a2ea70fd7084afa"
+        },
+        {
+          "path_id": "-7259426209788874978",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "ce60df285fbece55e029d14982a472df7de55baf2dcbe56a90a443fb3919b80e"
+        },
+        {
+          "path_id": "-7002960518151622882",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "98c0526e7abb764427c85b348af825cffb9d61721487d6cf5d60363b66a00e18"
+        },
+        {
+          "path_id": "-6481263150301270242",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "57e920cd8e6c6064527910efaeb6e4dbf46bded958c8c294d15f1e6acd07c0ac"
+        },
+        {
+          "path_id": "-5815037147092504802",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "ff4433e06ac35743533983b5bc654467be0b2afbccf3359fb6025368c299c74a"
+        },
+        {
+          "path_id": "-5390851054007898338",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "9e644aa00df9a92f34d265fe7f3236c4e3f22969407f4707e00c983d32b34a3b"
+        },
+        {
+          "path_id": "-4996046165953958114",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "01a8da0b01c99660628dc963297c2fba73866d21e9c2d78337b0a21ee5d1014f"
+        },
+        {
+          "path_id": "-4703060492120707298",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "344d726df694fe761c2b43dcea79978074d2872c89bffaba368857cec2d56e7e"
+        },
+        {
+          "path_id": "-4382546964148605154",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "d9cee15b062c0d97ef560cdedab2f4f6793d32afc483cef7ed1ebd41d3c036d4"
+        },
+        {
+          "path_id": "-4289470019583365346",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "2c63105e8d92cd32f7640865fdd309ac473384f8bade02333319f3392e633e7e"
+        },
+        {
+          "path_id": "-3356535561091436770",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "e0b615cd6ed051d7c078806b114fd9c0c11d5b53530fcd8eccb4244ac224ceb8"
+        },
+        {
+          "path_id": "-2834059623420940514",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "f3bfc5fb9c1ebc5026a28e1bcf4ce07a502e2e529845e6e62a3da08b4fc31083"
+        },
+        {
+          "path_id": "-2447590146230014178",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "c3e5996f63c5dd6adfe38e3af06ed082d4bfe536bf0aa47cb948ab340390d6e9"
+        },
+        {
+          "path_id": "-2342924166463770850",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "c9a3a1c4198e8d91cce25f31761285d6a6522a339d3e21554b73e51bbf8134aa"
+        },
+        {
+          "path_id": "-2219897280274256098",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "c413003f9637479e0e94cbd44f74004b95473ec2554b9cdba42fc3dc4d37abfb"
+        },
+        {
+          "path_id": "-2094571427997438178",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "c76c310d44d780de373c62c91fc09fd0d1d966475f63592bc4416c3c72bdca24"
+        },
+        {
+          "path_id": "-1955821088380768482",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "cf7b91f187b484decc9b7afb848f14ef6b1523b67bd52e7724306deb3ee640a4"
+        },
+        {
+          "path_id": "-1609062827761553634",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "f9593fc25a3e87688c2fd0794203ca99f45ccb1a90093f65b81918e9ceeaa8d3"
+        },
+        {
+          "path_id": "-1428285972793151714",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "00a07ca407f85e82d368fe43069fd44926c949b1ab59e09d1b31847ffe800cc0"
+        },
+        {
+          "path_id": "-696850781181268194",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "207636aae918bed1c366feea89626710bbb0a5d1a488ea944eda549c91fce5fa"
+        },
+        {
+          "path_id": "-198209383773982946",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "00a5d2b72765f2b564ca7b94e42d3acebd89500b49c8eb814d99482a027fa64c"
+        },
+        {
+          "path_id": "456001948143496990",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "4b0873bb9bfff095b45a02f6b9257970207430cc82a989287e777b7e0976b2bf"
+        },
+        {
+          "path_id": "479742554679258910",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "b8c008e665cba241c25d9715eac80eace230f303ec1ec2ce7559417e4a1dbda2"
+        },
+        {
+          "path_id": "731663427011653406",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "cc313edd2e2aca4d99daf8029ce6322bbbac5de18672af6d48e830f1659555e8"
+        },
+        {
+          "path_id": "796314497497870110",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "71c7de057cf28314add071d50a7e82a2a488a9a46289c956a923cde59e797052"
+        },
+        {
+          "path_id": "935556731658612510",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "9e65c8038ddeadcb8e000b79b875597e9a93725f67f8ffad47a691a7427c8c4e"
+        },
+        {
+          "path_id": "1812704943749377822",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "49d049cbb738e67b622d33615fbb8be4c9a798e18b4fa3d69a340c156d69dc61"
+        },
+        {
+          "path_id": "2254519284400434974",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "58071b20f6ec1d21e971ebc448533d195dbb54d1603122551a69ba151adf311d"
+        },
+        {
+          "path_id": "2646240889703149342",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "86d3aec9d6f8a73dde439bf7ec7b79f980ebda86ef4e2f12ce0aba2caf5db207"
+        },
+        {
+          "path_id": "4986101603288461086",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "a39af7abfd2a628370a00b5b7da6baa347861d968bc5d81280c585318f8be6cb"
+        },
+        {
+          "path_id": "5019541295184588574",
+          "name": "soldier:Solder_LOD1",
+          "bones": 83,
+          "sha256": "d668e5595caa8443df7f10ecb70e8fcd2dc1b104d7fd7bb9e8e08c31f79683d0"
+        },
+        {
+          "path_id": "6559578110459162398",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "d51c11057784ad8914e5825ecb85162202a66849a6721e663884c8a23f58455d"
+        },
+        {
+          "path_id": "7123693674590023454",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "8a8d4431bdad37b280d881b048f195bf32aa9c5cc2974cd7d604620ace3f626d"
+        },
+        {
+          "path_id": "7487892524537786142",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "ce8d86bdd275144f50b972f9bd251fb244db0aabd51f617872b2da6591c06ac8"
+        },
+        {
+          "path_id": "7937434462354386718",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "4463d486d5958dc96b13f317a187f8988030203b0401c6b3a222bfc81272e26f"
+        },
+        {
+          "path_id": "8120766279474851614",
+          "name": "soldier:Solder_LOD0",
+          "bones": 83,
+          "sha256": "d4a51a7e890ae7003f608f6d2c622dd81c816b670bc93f3884e2bf5e4546bd7b"
+        },
+        {
+          "path_id": "9069423687597993758",
+          "name": "soldier:Solder_LOD2",
+          "bones": 83,
+          "sha256": "39c972f1993ba31d83be083bfb81eaf7f83717bf2f331254c595c89d6167c06c"
         }
       ],
       "identity_verified": true
