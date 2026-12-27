@@ -8,11 +8,11 @@ Public releases import a locally owned M1A0 archive through the file chooser. Th
 
 ## Run
 
-For the first run after upgrading from build 24397779, keep the old backup directory. Use a fresh `--state` directory and start with original Steam bundles for build 27682149. Restore only from a matching build.
+For the first run after upgrading from an earlier build, keep the old backup directory. Use a fresh `--state` directory and start with original Steam bundles for build 27699603. A Steam patch can leave a mixture of original and modified files. If MWC was active during the update, verify game files in Steam before taking the new snapshot. Restore only from a matching build.
 
 Extract the entire distribution. On Linux run `./MWC-Installer`; on Windows run `MWC-Installer.exe`. Keep all adjacent runtime/assets folders. No Python installation is needed for the packaged distributions. Linux requires Cairo and X11 libraries and runs through Xwayland on KDE Wayland. The GUI is forced to native mode; it does not start FT's web server.
 
-The preferred window is 1180 x 1400 with a 128-pixel seal. It fits the monitor under the pointer and maximizes when that size cannot fit, keeping native window controls accessible. Game detection reads Steam library records (including Windows registry Steam roots). You can enter the Combat Master game directory manually. Current build guard: 27682149, Unity 6000.3.29f1. Windows game-bundle compatibility remains experimental and has not been validated against a Windows game installation.
+The preferred window is 1180 x 1400 with a 128-pixel seal. It fits the monitor under the pointer and maximizes when that size cannot fit, keeping native window controls accessible. Game detection reads Steam library records (including Windows registry Steam roots). You can enter the Combat Master game directory manually. Current build guard: 27699603, Unity 6000.3.29f1. Windows game-bundle compatibility remains experimental and has not been validated against a Windows game installation.
 
 Persistent backups, selections and logs are under `~/.local/share/combat-master-mwc` (or `$XDG_DATA_HOME/combat-master-mwc`) on Linux, and `%LOCALAPPDATA%\CombatMasterMWC` on Windows. `--state DIRECTORY` selects another directory. Do not delete backups before restoration. Previously installed legacy MWC layers need their verified original snapshots imported first; they must not be treated as pristine game files.
 

@@ -11,9 +11,9 @@ retexture work, not the cat prototype. More captures are in
 
 ## Current state
 
-The Season 6 preview targets Linux Steam build **27682149**. It adds Pokrovsk terrain and sky materials, the racing collection, Mercy Racer and Vixen Racer, and refreshed Ghost bindings. The installer checks the backup build before recovery.
+The Season 6 preview targets Linux Steam build **27699603**. It adds Pokrovsk terrain and sky materials, the racing collection, Mercy Racer and Vixen Racer, and refreshed Ghost bindings. The installer checks the backup build before recovery.
 
-**Upgrading from an earlier build?** Keep your old backups. Start with original Steam files for build 27682149 and use a fresh [installer state directory](installer/README.md) with `--state`. Use that same directory on subsequent launches. Never restore an older build’s bundles over Season 6.
+**Upgrading from an earlier build?** Keep your old backups. Start with original Steam files for build 27699603 and use a fresh [installer state directory](installer/README.md) with `--state`. Use that same directory on subsequent launches. A Steam patch can replace only some modded files. Verify game files in Steam before taking the new snapshot if any earlier mods remain. Never restore an older build’s bundles over Season 6.
 
 | Feature | State |
 | --- | --- |
@@ -37,7 +37,7 @@ The Season 6 preview targets Linux Steam build **27682149**. It adds Pokrovsk te
 | Lynx cat audio | Seven shot/reload/bolt samples replaced with addon cat noises; exact PCM/FMOD round-trip, in-game audition pending |
 | FOV management / crosshair overlay | Not implemented in this repository |
 
-The inspected build is Steam **2281730**, build **27682149**, native Linux
+The inspected build is Steam **2281730**, build **27699603**, native Linux
 Unity **6000.3.29f1 / IL2CPP**. Unknown builds stop at the version/hash guards.
 There is no Mono loader, process injection, network modification or integrity
 bypass. Use these experiments offline or in an explicitly authorized setup.
@@ -115,7 +115,7 @@ preset. Mixed atlases/layers receive documented whole-surface approximations;
 the tool does not infer semantic regions inside an atlas. UI, effects,
 normals, masks, packed material maps and baked lighting remain separate.
 
-On Steam build 27682149, the full preset changed 5,845 individual albedos
+On Steam build 27699603, the full preset changed 5,845 individual albedos
 and created 16 category-specific copies of nine shared textures. It rebound
 43 material slots and preserved transparency through all 58 array layers.
 The Pokrovsk terrain uses eight diffuse layers. Its normal and occlusion

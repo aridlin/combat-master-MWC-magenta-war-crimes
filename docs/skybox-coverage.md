@@ -1,6 +1,6 @@
 # Skybox reference coverage
 
-## Build 27682149
+## Build 27699603
 
 The Linux build has 23 map RenderSettings records. All 20 assigned sky references resolve to the reviewed materials. Three records have no assigned sky. Pokrovsk initially references the shared `Skybox_v2_BR`. The module also covers its three local variants, `Skybox_Day_Pokrovsk`, `Skybox_Sunset_Pokrovsk` and `Skybox_v2_Pokrovsk`. The lobby keeps its own default sky.
 

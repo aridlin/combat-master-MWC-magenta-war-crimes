@@ -62,7 +62,7 @@ def build(config,settings):
         if name not in levels or o.type.name!='MeshRenderer' or renderer.m_GameObject.m_FileID:
             raise ValueError('Unexpected Little Bird glass owner')
         levels[name]+=1
-    if set(levels.values())!={9}:raise ValueError('Expected nine Little Bird bodies per LOD for build 27682149')
+    if set(levels.values())!={9}:raise ValueError('Expected nine Little Bird bodies per LOD for build 27699603')
     count=sum(levels.values())
     oid=key(obj.assets_file.name,obj.path_id);obj.save_typetree(clear_glass(obj.read_typetree()))
     output=out/RELATIVE;output.parent.mkdir(parents=True,exist_ok=True);temp=output.with_name(output.name+'.partial');temp.write_bytes(env.file.save(packer='lz4'));temp.replace(output);del env;gc.collect()

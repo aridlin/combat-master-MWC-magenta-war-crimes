@@ -18,7 +18,7 @@ AimPoint, transforms, attachment data, zoom, scripts, animations and collision
 remain byte-exact. The new front-post top is aligned to the inspected AimPoint
 height (0.0147 m); game-visible ADS alignment is not yet verified.
 
-Build 27682149 adds reflex 274, ACOG 526 and sniper 784. The English table duplicates the description key for 526, so the sniper entry uses its internal racing name. GUIDs and texture IDs identify all three.
+Build 27699603 retains reflex 274, ACOG 526 and sniper 784. The English table duplicates the description key for 526, so the sniper entry uses its internal racing name. GUIDs and texture IDs identify all three.
 
 Use only offline or explicitly authorized environments. This is an asset
 replacement, not a modding API supplied by the developer. No process injection
